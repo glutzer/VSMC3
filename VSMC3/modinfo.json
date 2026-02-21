@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "vsmcthree",
+  "name": "VSMC3",
+  "authors": [
+    "nuts"
+  ],
+  "description": "In-game model editor",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "",
+    "nutslib": "3.0.10"
+  },
+  "side": "Client"
+}

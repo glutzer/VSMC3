@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CakeBuild", "CakeBuild\CakeBuild.csproj", "{DCE5F2FB-6F4A-4F31-A9E5-E107E7925797}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VSMC3", "VSMC3\VSMC3.csproj", "{817EE2D9-9715-49A6-938E-FE1C3C7B4B2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCE5F2FB-6F4A-4F31-A9E5-E107E7925797}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE5F2FB-6F4A-4F31-A9E5-E107E7925797}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE5F2FB-6F4A-4F31-A9E5-E107E7925797}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE5F2FB-6F4A-4F31-A9E5-E107E7925797}.Release|Any CPU.Build.0 = Release|Any CPU
+		{817EE2D9-9715-49A6-938E-FE1C3C7B4B2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{817EE2D9-9715-49A6-938E-FE1C3C7B4B2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{817EE2D9-9715-49A6-938E-FE1C3C7B4B2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{817EE2D9-9715-49A6-938E-FE1C3C7B4B2A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42B45477-147C-484D-A610-A182A8B0826A}
+	EndGlobalSection
+EndGlobal
